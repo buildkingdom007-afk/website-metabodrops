@@ -1,0 +1,31 @@
+# Metabo Drops Independent Guide
+
+> An independent, affiliate-supported guide to Metabo Drops, a liquid supplement added to coffee for metabolic wellness. This site does not make or sell the product. Facts checked 1 December 2026.
+
+## Key facts
+- Sold as a 1 fl oz (30 ml) liquid; the official site directs 1 drop in coffee per day.
+- Vendor describes it as soy-, dairy- and gluten-free and vegetarian.
+- Available only online through the official store.
+- Refunds within 60 days of ordering require returning the product; shipping and handling is kept.
+- No clinical trial of the finished product was found.
+- Ingredient amounts and the full Supplement Facts panel are not shown on the official website.
+- Label lines (per serving): Chlorogenic Acid; Camellia Sinensis; Chromium; L-Carnitine; L-Theanine; Vitamin Complex
+- Prices per order page: 2-Bottle Pack $79/bottle, total $158 (Shipping added at checkout), 10-Bottle Pack $29/bottle, total $290 (Includes free shipping, per the vendor), 4-Bottle Pack $49/bottle, total $196 (Shipping added at checkout)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; ClickBank is the retailer
+
+## Main pages
+- [Home](https://website-metabodrops.vercel.app/): overview and product information
+- [Benefits](https://website-metabodrops.vercel.app/#benefits)
+- [How It Works](https://website-metabodrops.vercel.app/#how-it-works)
+- [Ingredients](https://website-metabodrops.vercel.app/#ingredients)
+- [Comparison](https://website-metabodrops.vercel.app/#comparison)
+- [Pricing](https://website-metabodrops.vercel.app/#pricing)
+- [FAQ](https://website-metabodrops.vercel.app/#faqs)
+- [Sources](https://website-metabodrops.vercel.app/#sources): educational resources
+- [Privacy Policy](https://website-metabodrops.vercel.app/privacy-policy/)
+- [Terms of Use](https://website-metabodrops.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://website-metabodrops.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://website-metabodrops.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://website-metabodrops.vercel.app/shipping-policy/)
+- [Refund Policy](https://website-metabodrops.vercel.app/refund-policy/)
